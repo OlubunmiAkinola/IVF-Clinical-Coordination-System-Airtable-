@@ -6,7 +6,7 @@ fertility clinic managing 60 active patients simultaneously
 across 12 treatment stages. Replaced a spreadsheet-based 
 process where coordinators were tracking medication 
 schedules, lab results, appointments, and cycle stages 
-manually — for six dozen patients at once.
+manually for six dozen patients at once.
 
 **A missed lab flag or forgotten appointment in an IVF 
 cycle is not an administrative error. It has real clinical 
@@ -20,15 +20,15 @@ consequences. This system was built with that standard in mind.**
 - All tracking done in spreadsheets with no automation
 - No early warning system for critical lab results
 - Coordinators carrying the full patient picture 
-  in their heads — zero operational visibility
-- Manual appointment reminders — things were getting missed
+  in their heads -zero operational visibility
+- Manual appointment reminders- things were getting missed
 
 ---
 
 The Solution
 A fully relational five-table Airtable system with 
 linked records, automated alerts, role-specific 
-interfaces, and daily briefing automations — giving 
+interfaces, and daily briefing automation, giving 
 every team member exactly the information they need 
 without switching between tools or asking anyone.
 
@@ -75,7 +75,7 @@ to both the assigned coordinator and the attending
 physician — without anyone having to check manually.**
 
 Cycle Stage Transition Notifications
-When a patient moves to a new treatment stage — 
+When a patient moves to a new treatment stage,
 the assigned coordinator receives an instant 
 notification with patient name, new stage, 
 and next required actions.
@@ -95,12 +95,12 @@ before their shift begins listing:
 
 
 Role-Specific Interfaces
-Four separate Airtable Interfaces built — 
+Four separate Airtable Interfaces built,
 each showing only what that role needs:
 
 | Role | What They See |
 |------|---------------|
-| Clinical Coordinators | Full patient picture — all tables |
+| Clinical Coordinators | Full patient picture - all tables |
 | Nurses | Today's medication administrations |
 | Lab Team | Result entry form + flagged results |
 | Admin Staff | Appointment scheduling + patient contacts |
@@ -110,7 +110,7 @@ each showing only what that role needs:
 Results
 - 60 active patients managed with zero manual 
   coordination overhead
-- Critical lab results surface immediately — 
+- Critical lab results surface immediately,
   no manual checking required
 - Every coordinator starts their shift with a 
   complete, structured briefing
@@ -129,6 +129,7 @@ Tools Used
 
 Screenshots
 
+Watch a walk-through video here: (https://rb.gy/l8ke4v)
 
 ---
 
