@@ -1,4 +1,4 @@
-IVF Clinical Coordination System — Airtable
+IVF Clinical Coordination System - Airtable
 
 Overview
 A five-table relational Airtable system built for a 
@@ -148,5 +148,5 @@ makes data work.
 
 ---
 
-*Built by Olubunmi Akinola — AI-Powered Operations Specialist*  
+*Built by Olubunmi Akinola - AI-Powered Operations Specialist*  
 *[LinkedIn](https://www.linkedin.com/in/olubunmi-akinola-acicrm-ch-scm-cpgd-crm-mmba/)) | aoluwabunmilofe@yahoo.com*
