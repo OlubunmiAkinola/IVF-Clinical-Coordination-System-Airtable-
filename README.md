@@ -129,7 +129,7 @@ Tools Used
 
 Screenshots
 
-Watch a walk-through video here: (https://rb.gy/l8ke4v)
+Watch a walk-through video here: ((https://youtu.be/GzN7ckiumsg)
 
 ---
 
