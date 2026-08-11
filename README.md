@@ -127,7 +127,7 @@ Tools Used
 
 ---
 
-Screenshots
+Walk-through video
 
 Watch a walk-through video here: ((https://youtu.be/GzN7ckiumsg)
 
